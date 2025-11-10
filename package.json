@@ -1,0 +1,24 @@
+{
+  "name": "plataforma-networking",
+  "version": "1.0.0",
+  "description": "Plataforma de Gestão para Grupos de Networking - Teste Técnico Fullstack",
+  "scripts": {
+    "setup": "bash setup.sh",
+    "dev:backend": "cd backend && npm run start:dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "test:backend": "cd backend && npm test",
+    "db:up": "docker-compose up -d",
+    "db:down": "docker-compose down"
+  },
+  "keywords": [
+    "networking",
+    "nestjs",
+    "nextjs",
+    "typescript",
+    "fullstack"
+  ],
+  "author": "Fullstack Developer",
+  "license": "MIT"
+}
